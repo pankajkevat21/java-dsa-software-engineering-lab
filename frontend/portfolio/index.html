@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pankaj Kevat — MCA graduate and software developer portfolio." />
+  <title>Pankaj Kevat | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portfolio-styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#top">PK<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell reveal">
+      <div class="hero-copy">
+        <p class="availability"><i></i> Available for opportunities</p><p class="eyebrow">MCA Graduate · Software Developer</p>
+        <h1>Building useful systems<br /><span>with thoughtful code.</span></h1>
+        <p class="lede">I’m Pankaj Kevat, a Java and data-focused developer from Indore. I enjoy turning complex problems into clean, practical products across backend, analytics, and AI.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">View my work <span>↗</span></a><a class="button button-ghost" href="mailto:pankajkevat21@gmail.com">Let's connect</a></div>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-core">PK</div><span class="orbit-label label-one">JAVA</span><span class="orbit-label label-two">AI</span><span class="orbit-label label-three">DATA</span></div>
+    </section>
+
+    <section id="about" class="section-shell split-section"><div><p class="eyebrow">01 / About</p><h2>Curious by default.<br /><span>Practical by design.</span></h2></div><div class="section-copy"><p>Master of Computer Application graduate with a strong foundation in Java, data structures, backend development, and data analytics.</p><p>My experience ranges from building a secure full-stack expense platform to dockerizing an offline RF classification pipeline. I care about measurable outcomes, maintainable code, and learning fast.</p><div class="quick-facts"><div><strong>7.67</strong><small>MCA CGPA</small></div><div><strong>3</strong><small>Featured projects</small></div><div><strong>2026</strong><small>Hackathon finalist</small></div></div></div></section>
+
+    <section id="work" class="section-shell"><div class="section-heading"><div><p class="eyebrow">02 / Selected work</p><h2>Projects that solve<br /><span>real problems.</span></h2></div><p class="heading-note">A selection of systems, products, and experiments I’ve built.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured"><div class="project-top"><span class="project-number">01</span><span class="project-type">Backend · AI</span></div><h3>SIETech — Autonomous RF Classification Engine</h3><p>Offline YOLO-based RF analyzer that detects spectrogram signals and matches them against SQLite across Drone, Wi-Fi, and Bluetooth classes.</p><ul><li>Mapped spectrogram pixels to real-world frequency and time.</li><li>Dockerized for air-gapped CLI and Flask deployment.</li><li>Added LLM metrics including tokens/sec and cost/request.</li></ul><div class="tags"><span>Python</span><span>Flask</span><span>YOLO</span><span>Docker</span><span>SQLite</span></div><a class="project-link" href="#contact">Discuss project ↗</a></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">02</span><span class="project-type">Full stack</span></div><h3>Personal Expense Management System</h3><p>A secure expense management platform with authentication, category-based tracking, and dashboards for daily, monthly, and category-wise insights.</p><ul><li>JWT authentication and BCrypt password hashing.</li><li>React, Spring Boot, and MySQL architecture.</li><li>Applied Big O analysis while solving DSA problems.</li></ul><div class="tags"><span>Java</span><span>React</span><span>Spring Boot</span><span>MySQL</span></div><a class="project-link" href="#contact">Discuss project ↗</a></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">03</span><span class="project-type">Analytics · ML</span></div><h3>India Air Quality Analytics</h3><p>Exploration of 24,849 AQI records across 26 Indian cities, with predictive modeling and interactive dashboards.</p><ul><li>Random Forest model achieved 0.89 R² across 8 pollutants.</li><li>Identified PM2.5 as the top contributor at ~58%.</li><li>Built Power BI and Streamlit dashboards.</li></ul><div class="tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>Streamlit</span></div><a class="project-link" href="#contact">Discuss project ↗</a></article>
+      </div>
+    </section>
+
+    <section id="skills" class="section-shell skills-section"><div><p class="eyebrow">03 / Toolkit</p><h2>Tools I use to<br /><span>make things work.</span></h2></div><div class="skill-cloud"><span class="skill-primary">Java</span><span>Python</span><span>Spring Boot</span><span>React</span><span>SQL</span><span>Docker</span><span>Flask</span><span>MySQL</span><span>SQLite</span><span>Power BI</span><span>Streamlit</span><span>LangGraph</span><span>CrewAI</span><span>Generative AI</span><span>RAG</span><span>AI agents</span><span>DSA</span><span>Git</span><span>Azure DevOps</span><span>CI/CD</span></div></section>
+
+    <section class="section-shell education-section"><div><p class="eyebrow">04 / Background</p><h2>Always learning.<br /><span>Always shipping.</span></h2></div><div class="timeline"><div class="timeline-item"><span>2025 — 2027</span><h3>Master of Computer Application</h3><p>IPS Academy, Indore · CGPA 7.67 / 10</p></div><div class="timeline-item"><span>2022 — 2025</span><h3>Bachelor of Computer Application</h3><p>Makhanlal Chaturvedi National University, Bhopal · CGPA 7.8 / 10</p></div><div class="timeline-item"><span>2026</span><h3>Finalist — Flying Wings National-Level Hackathon</h3><p>IIT Jodhpur · Selected for on-campus finals with SIETech.</p></div></div></section>
+
+    <section id="contact" class="contact-section"><div class="section-shell contact-inner"><p class="eyebrow">05 / Contact</p><h2>Have a problem worth<br /><span>solving together?</span></h2><p>Whether it’s a backend challenge, an analytics project, or an AI idea, I’d love to hear about it.</p><a class="button button-primary" href="mailto:pankajkevat21@gmail.com">pankajkevat21@gmail.com ↗</a><div class="contact-links"><a href="tel:+917489583598">+91 74895 83598</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://leetcode.com/" target="_blank" rel="noreferrer">LeetCode</a></div></div></section>
+  </main>
+  <footer class="site-footer"><span>© 2026 Pankaj Kevat</span><span>Designed & built with intent.</span></footer>
+  <script src="portfolio-interactions.js"></script>
+</body>
+</html>
